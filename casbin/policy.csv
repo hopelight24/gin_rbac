@@ -1,0 +1,7 @@
+p, superadmin, /api/v1/admin/*, (GET)|(POST)|(PUT)|(DELETE)
+p, company_admin, /api/v1/company/*, (GET)|(POST)|(PUT)|(DELETE)
+p, customer, /api/v1/customer/*, (GET)|(POST)|(PUT)|(DELETE)
+
+g, superadmin, superadmin
+g, company_admin, company_admin
+g, customer, customer
